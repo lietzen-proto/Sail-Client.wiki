@@ -13,7 +13,7 @@ Sail Client requires QBittorrent to download torrents and to connect to QBittorr
 4. Set a username and password, then run `setup.py`
 > Reminder: the password will be stored in plain text, so don't set it to something similar to the password you would use on a website
 ## Setup.py
-When you run setup, you are going to see a prompt warning you about enabling the server, ignore it as you followed [QBittorrent Setup](https://github.com/lietzen-proto/Sail-Client/wiki/_new#qbittorrent-setup)
+When you run setup, you are going to see a prompt warning you about enabling the server, ignore it as you followed QBittorrent Setup
 * It will then ask for the username you set earlier
 >![image](https://github.com/user-attachments/assets/cedf21e5-e4ef-4298-831b-8b9d258e5ea5)
 * follow setup to completion, then launch Sail Client from your preferred app launcher.
